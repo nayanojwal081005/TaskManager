@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Task Manager</h1>
+            <p>Organize your tasks and track your progress.</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Total Tasks</span>
+                <h2 id="total-count">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Pending</span>
+                <h2 id="pending-count">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Completed</span>
+                <h2 id="completed-count">0</h2>
+            </div>
+        </section>
+
+        <section class="task-panel">
+
+            <form id="task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Enter a new task"
+                    aria-label="New task"
+                    maxlength="150"
+                    required
+                >
+                <button type="submit">Add Task</button>
+            </form>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter" data-filter="pending">
+                    Pending
+                </button>
+
+                <button class="filter" data-filter="completed">
+                    Completed
+                </button>
+            </div>
+
+            <ul id="task-list"></ul>
+
+            <p id="empty-message">No tasks available.</p>
+
+        </section>
+
+        <footer>
+            <p>Task Manager | Cloud Deployment Project</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
